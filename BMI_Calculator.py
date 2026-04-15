@@ -1,0 +1,1 @@
+print("Hello, BMI app is running")
